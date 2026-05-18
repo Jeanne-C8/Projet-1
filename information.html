@@ -1,0 +1,47 @@
+<!DOCTYPE html> <!--identifie le doc type html-->
+<html lang="fr"> <!--identifie la langue-->
+    <head>
+        <title> Information</title> <!--titre de la page-->
+        <!--insérer le favicon logo ubs-->
+        <link rel="shortcut icon" href="icon.png">
+        <!--lien css mise en forme-->
+        <link rel="stylesheet" href="information.css">
+        <script src="information.js"></script>
+    </head>
+<!--corps du site-->
+<body>
+    <!--lien avec l'image et la site index-->
+    <a href="index.html">
+        <img src="LogoGI.jpg" width="250px" height="180px" alt="LogoGI.jpg">
+    </a>
+<div class="information">
+    <h2 style="text-align :justify;">Plus d'information</h2>
+    <br>
+    <iframe src=" https://www.univ-ubs.fr/fr/index.html " height="300px"width="100%" id="Iframe_ENSIBS"></iframe>
+     <!--Intergrer un lien dans un texte-->
+        <h3 style="color: brown;"> Découvrir plus d'information sur notre site :<a href="https://www-ensibs.univ-ubs.fr/fr/index.html">site ensibs</a></h3>
+    <h2 style="text-align: justify;">Nous contacter</h2>
+        <h3 style="color: brown;">Retrouvez-nous sur notre site de Lorient</h3>
+    <br>
+     <!--lien premier bouton pour changement de texte-->
+        <button id="button-find" onclick="Fonction()" style="text-align: center;">Retrouvez nous!</button>
+    <h2 style="text-align: justify;">Dernière consultation</h2>
+    <br>
+<!--lien deuxième bouton pour afficher la date (quand erreurs on peut recopier le code CSS ici)-->
+        <button id="button-c" onclick="
+ document.getElementById('button-click').textContent = 
+    new Date().toLocaleString('fr-FR'),
+        { 
+        weekday: 'long', 
+        year: 'numeric', 
+        month: 'long', 
+        day: 'numeric', 
+        hour: '2-digit', 
+        minute: '2-digit', 
+        second: '2-digit'};" >Cliquer ici</button>
+    <!--on rappele le nom du bouton ici pour afficher la date en dessous et donc le résultat-->
+    <p id= "button-click" ></p>
+</div>
+
+</body>
+</html>

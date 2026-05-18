@@ -1,0 +1,61 @@
+/*pour mise en forme du site*/
+/*dislay flex = rend les objets flexible, espace et largeur en centrant les éléments*/
+.contaignerleftright{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: auto; /*centre le contenu horizontalement*/
+} 
+.left, .right {
+    width: 60%;
+    padding: 5px;
+}
+
+.button-style{
+    background-color: chartreuse; /*couleur de fond*/
+    border: none; /*pas de bordure*/
+    color: beige; /*couleur du texte*/
+    padding: 15px; /*espacement interne*/
+    text-align: center; /*alignement du texte*/
+    text-decoration: none ; /* pas de soulignement*/
+    font-size: 18px; /*taille de police*/
+    margin: 4px; /*espacement externe*/
+    cursor: pointer ; /*forme de curseur*/
+    font-weight:  bold; /* afficher le style gras*/
+    display: inline-block; /*centrer*/
+    width: 205px;
+
+}
+
+body, html { /*style de base pour html pour s'assurer que l'interface utilisateur soit correcte, on ne met pas de point cr mot pas défaut du html*/
+    height: 100%;
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+}
+
+.main{   /*c'est une de nos fonctions donc on met un point*/
+    display: flex; /*rend les éléments flexibles*/
+        flex:1; /*ajoute une section à celle existante*/
+        width: 70%;
+        margin: auto;
+}
+
+.content{
+    width: 80%;
+    padding: 20px ;
+}
+
+.sectionsleft{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sectionleft{
+    background-color: blueviolet;
+    width: 230px;
+    padding: 10px;
+    margin: 10px;
+}

@@ -1,0 +1,55 @@
+.containeradmission{ 
+    width: 80%;
+    margin: 2px auto; /*Centre le contenu*/ 
+    padding: 30px; 
+} 
+table, th, td { 
+    border: 1px solid black; 
+    border-collapse: collapse; /*bordures adjacentes des cellules*/ 
+} 
+
+th{ text-align: left; } /*Table2*/ 
+
+
+caption{ caption-side: top;/*Légende au-dessus du tableau*/ 
+    font-size: 18px; 
+    margin-bottom: 10px;/*Espace entre la légende et le tableau*/ 
+    font-weight: bold; text-align: center;/*Centrer la légende*/
+    color: green; /*Couleur verte*/ 
+    }
+
+#myfooter{
+    background-color: blue;
+    color: black;
+    padding: 40px;
+    text-align: center;
+}
+
+#myfooter{ background-color: rgb(6, 75, 173);/* Couleur de fond du boutton*/  
+    text-align: center;/*Alignement du texte*/ 
+    font-size: 36px;/*Taille de la police*/ 
+    font-weight: bold;/* Poids de la police*/ 
+    margin-top: 20px;/*Marges*/ 
+    text-transform: uppercase;/*Transforme toute les lettres en majuscules*/
+    letter-spacing: 2px; 
+}
+
+#myfooter:hover{ /*permet de passer la souris dessus = changement de couleur*/
+    color: green;
+}
+
+#button-myfooter{
+    display: block; /*afficher en tant que bloc pour avoir toute la largeur*/
+    background-color: lightblue;/* Couleur de fond du boutton*/ 
+    color: white;/*Couleur du texte*/ 
+    border: 5px solid black;/*Bordure dorée*/ 
+    padding: 15px 40px;/* Espacement intérieur*/ 
+    text-align: center;/*Alignement du texte*/ 
+    font-size: 22px;/*Taille de la police*/ 
+    font-weight: bold;/* Poids de la police*/ 
+    margin: 50px auto;/*Marges*/ 
+    cursor: pointer; 
+    font-family: 'Times New Roman';/* Typographie*/
+}
+
+
